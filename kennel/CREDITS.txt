@@ -1,0 +1,9 @@
+Photos: Unsplash License, https://unsplash.com/license
+Fonts: Google Fonts (SIL OFL). three.js: MIT.
+
+- img/manners.webp: https://unsplash.com/photos/5q7G1zwQvtY by @john_tuesday
+- img/hug.webp: https://unsplash.com/photos/ISg37AI2A-s by @ericjamesward
+- img/field.webp: https://unsplash.com/photos/0WJBoHc_EWo by @alvannee
+- img/leash.webp: https://unsplash.com/photos/aI3EBLvcyu4 by @mnelson
+- img/recall.webp: https://unsplash.com/photos/TB8lhyD9dVc by @kowalsky_studios_
+- img/puppy.webp: https://unsplash.com/photos/AiKqyABzG-s by @calecrunchy

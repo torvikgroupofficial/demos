@@ -1,0 +1,8 @@
+Photos: Unsplash License, https://unsplash.com/license
+Fonts: Google Fonts (SIL OFL). three.js: MIT.
+
+- img/passed.webp: https://unsplash.com/photos/5OOUed0eWAU by @omotayo_ty
+- img/road.webp: https://unsplash.com/photos/TW-rxLXqJUs by @timberfoster
+- img/student.webp: https://unsplash.com/photos/4STq2B24S1k by @janbaborak
+- img/mirror.webp: https://unsplash.com/photos/GXA2XiAsko8 by @solarfri
+- img/seat.webp: https://unsplash.com/photos/2Nzn8MJrbW4 by @i_am_vitality

@@ -1,0 +1,19 @@
+/*
+  X-Robots-Tag: noindex, nofollow
+  X-Content-Type-Options: nosniff
+/monument/kit/*
+  Cache-Control: public, max-age=604800
+/upholstery/kit/*
+  Cache-Control: public, max-age=604800
+/septic/kit/*
+  Cache-Control: public, max-age=604800
+/marine/kit/*
+  Cache-Control: public, max-age=604800
+/machineshop/kit/*
+  Cache-Control: public, max-age=604800
+/driving/kit/*
+  Cache-Control: public, max-age=604800
+/kennel/kit/*
+  Cache-Control: public, max-age=604800
+/cleaning/kit/*
+  Cache-Control: public, max-age=604800

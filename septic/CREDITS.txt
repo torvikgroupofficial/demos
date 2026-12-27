@@ -1,0 +1,8 @@
+Photos: Unsplash License, https://unsplash.com/license
+Fonts: Google Fonts (SIL OFL). three.js: MIT.
+
+- img/truck.webp: https://unsplash.com/photos/0_vslOszrCc by @oviidaniel
+- img/shovel.webp: https://unsplash.com/photos/QgpPffII4jA by @zulfugarkarimov
+- img/farmhouse.webp: https://unsplash.com/photos/pGH1-iHveX0 by @rstar50
+- img/yard.webp: https://unsplash.com/photos/wVB2xrwwPkM by @sschusterphotoart
+- img/field.webp: https://unsplash.com/photos/6Cwh7YlkSW0 by @claybanks

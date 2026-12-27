@@ -1,0 +1,8 @@
+Photos: Unsplash License, https://unsplash.com/license
+Fonts: Google Fonts (SIL OFL). three.js: MIT.
+
+- img/mill.webp: https://unsplash.com/photos/sxtClAGwRck by @zhengjialuminum
+- img/lathe.webp: https://unsplash.com/photos/eaanLTG7TCU by @sven_daniel
+- img/wheel.webp: https://unsplash.com/photos/zcRrJK3qvJ4 by @anevans
+- img/chips.webp: https://unsplash.com/photos/7k3IJac07RE by @zoshuacolah
+- img/gear.webp: https://unsplash.com/photos/8MBTn3Z71zI by @jelly1024
