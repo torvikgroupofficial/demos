@@ -27,5 +27,7 @@ footer{background:var(--g);color:#e4e8e8;padding:90px var(--pad) 100px}.fl{font-
 .cap,.cap.on{top:74px;left:18px;right:18px;width:auto;transform:none}.cap h1{font-size:36px}.cap h2{font-size:31px}.cap p{font-size:17.5px;line-height:1.5;margin-top:12px}.cap .go{margin-top:18px}.btn{padding:13px 22px}
 .dg,.steps,.care,.qs,.quote{grid-template-columns:minmax(0,1fr)}.design{padding-left:0;padding-right:0}.dh,.ctl{padding:0 18px}.dh{margin-bottom:22px}.view{top:52px;height:44vh;height:44svh;min-height:300px;z-index:3}.hint{top:auto;bottom:8px;right:12px}.ctl button,.ctl input{scroll-margin:calc(44svh + 70px) 0 64px}.dg:has(.ctl input:focus) .view{height:27svh;min-height:0}.dg:has(.ctl input:focus) .hint{display:none}.ctl input{scroll-margin-top:calc(27svh + 80px)}.shapes{gap:6px}.shapes button{font-size:14px;padding-top:10px}.shapes svg{height:36px;width:42px}.p1,.p2{grid-template-columns:1fr 1fr;gap:10px}
 .steps{padding-top:0;gap:30px}.ph1 img{aspect-ratio:5/4}.steps li{grid-template-columns:44px 1fr}.fine{grid-column:1}.wide img{height:60vh}.care figure img{min-height:0;height:340px}.quote figure img{height:320px}footer{padding-bottom:60px}}
+/* chhoti laptop: button neeche ki lakeer se door */
+@media(min-width:761px) and (max-height:800px){.cap{top:46%}.cap h1{font-size:clamp(38px,min(5vw,7.8vh),76px)}.cap p{margin-top:14px}.cap .go{margin-top:20px}}
 
 
